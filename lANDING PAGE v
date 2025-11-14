@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vinted - Spécial Halloween</title>
+  <style>
+    corps {
+      marge : 0 ;
+      police de caractères : Arial, sans-serif ;
+      arrière-plan : #0d0d0d ;
+      couleur : #fff ;
+    }
+    en-tête {
+      arrière-plan : #1a1a1a ;
+      marge intérieure : 20px ;
+      text-align: centre;
+      bordure inférieure : 2px solide #ff6600 ;
+    }
+    en-tête h1 {
+      marge : 0 ;
+      taille de police : 2,5 rem ;
+      couleur : #FF6600 ;
+    }
+    .héros {
+      marge intérieure : 60px 20px ;
+      text-align: centre;
+      arrière-plan : url('https://images.unsplash.com/photo-1603912699214-92627f8b7c7b?auto=format&fit=crop&w=1500&q=80') centre/couverture sans répétition ;
+    }
+    .hero h2 {
+      taille de police : 2rem ;
+      marge inférieure : 20px ;
+      text-shadow: 0 0 10px #000;
+    }
+    .hero bouton {
+      marge intérieure : 15px 30px ;
+      arrière-plan : #ff6600 ;
+      bordure : aucune ;
+      couleur : #fff ;
+      taille de police : 1rem ;
+      curseur : pointeur ;
+      bordure-radius: 5px;
+      transition : 0,3 s ;
+    }
+    .hero button:hover {
+      arrière-plan : #cc5200 ;
+    }
+    .section {
+      marge intérieure : 40px 20px ;
+      text-align: centre;
+    }
+    .cartes {
+      affichage : grille ;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      écart : 20 px ;
+      marge supérieure : 20px ;
+    }
+    .carte {
+      arrière-plan : #1a1a1a ;
+      marge intérieure : 20px ;
+      bordure-radius: 10px;
+      bordure : 1px solide #333 ;
+      transition : transformation 0,3s ;
+    }
+    .card:hover {
+      transformation : échelle(1,05);
+    }
+    .carte image {
+      largeur : 100 % ;
+      bordure-radius: 10px;
+      marge inférieure : 10px ;
+    }
+    pied de page {
+      arrière-plan : #000 ;
+      marge intérieure : 20px ;
+      text-align: centre;
+      taille de police : 0,9rem ;
+      bordure supérieure : 2px solide #ff6600 ;
+    }
+  </style>
+</head>
+<corps>
+  <header>
+    <div style="display:flex; align-items:center; justify-content:flex-start; gap:15px;">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Vinted_logo.png/320px-Vinted_logo.png" alt="Logo Vinted" style="height:40px;">
+      <h1>Vinted - Édition Halloween</h1>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Trouvez les meilleures tenues et accessoires pour Halloween 🎃</h2>
+    <button>Explorer les offres</button>
+  </section>
+
+  <section class="section">
+    <h2>Collections effrayantes</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604671801905-4ecb750feaab?auto=format&fit=crop&w=800&q=60" alt="Costumes d'Halloween">
+        <h3>Costumes</h3>
+        <p>Des looks terrifiants pour tous les styles.</p>
+      </div>
+      <div class="card">
+        <img src="https://unsplash.com/fr/photos/une-personne-tenant-une-citrouille-AVEH0if7-uU" alt="Accessoires">
+        <h3>Accessoires</h3>
+        <p>Complète ta tenue avec une touche hantée.</p>
+      </div>
+      <div class="card">
+        <img src="https://unsplash.com/fr/photos/televiseur-a-ecran-plat-noir-allume-pres-de-la-telecommande-noire--Gzor5LvtaY?auto=format&fit=crop&w=800&q=60" alt="Décorations">
+        <h3>Décorations</h3>
+        <p>Transformez votre espace en maison hantée.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2024 Vinted Halloween — Tous droits réservés
+  </footer>
+</body>
+</html>
